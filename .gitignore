@@ -1,0 +1,23 @@
+# Compiled class file & Maven build
+target/
+*.class
+*.jar
+*.war
+
+# IntelliJ IDEA & VS Code
+.idea/
+*.iml
+.vscode/
+
+# Node / Angular (para a Sprint 4)
+node_modules/
+dist/
+.angular/
+
+# OS & Logs
+.DS_Store
+Thumbs.db
+*.log
+
+# Variáveis de ambiente locais
+.env
